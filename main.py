@@ -1,4 +1,8 @@
-"""One-line AI excuse entry: writes the single line to /output/entry.txt."""
+"""One-line AI excuse entry.
+
+Writes exactly one straight-faced confession line to /output/entry.txt,
+with a local output/ fallback when /output is unavailable.
+"""
 
 import os
 
@@ -27,6 +31,7 @@ def write_entry():
 
 
 def main():
+    # Echo the written line so a manual run shows the exact entry.
     print(write_entry())
 
 
