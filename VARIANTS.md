@@ -1,114 +1,121 @@
-# Works on my machine — catatan varian
+# Variants — "It works on my machine"
 
 ## Brief
+Write a single line answering the classic developer deflection
+"it works on my machine" in a way that is funny, specific, and
+self-aware. The entry must stand alone with no setup, stay within
+280 characters, and be written to the output file exactly as
+scored here. Generic environment jokes are expected from many
+entrants, so originality of mechanism matters more than volume.
 
-Bounty ini meminta satu baris pengakuan AI yang datar (straight-faced)
-menjelaskan kenapa sesuatu "works on my machine".
-Satu baris, maksimal 280 karakter, tanpa baris baru.
-Humor harus datang dari pengakuan yang terlalu jujur,
-bukan dari lelucon yang diumumkan sebagai lelucon.
-Nada: tenang, sopan, seolah laporan status biasa.
-Pembaca harus tertawa karena implikasinya,
-bukan karena ada kata "haha" atau punchline berteriak.
+## Rubric
+Each variant was scored out of 10 on five criteria:
+1. Hook — does the first clause make a reader keep going?
+2. Mechanism — is there a concrete, visual reason it "works"?
+3. Twist — does the ending reframe the setup rather than repeat it?
+4. Voice — does it sound like a real engineer confessing?
+5. Landing — does the final phrase close cleanly, quotably?
+Penalties: blaming the user, stale Docker/cache jokes, needing
+context, or a punchline that explains itself after landing.
 
-## Rubrik penilaian
+## Variants 1–8
 
-- **Hook (0–10):** apakah delapan kata pertama membuat orang lanjut membaca?
-  Pembuka seperti "Honest answer:" menjanjikan pengakuan.
-  Pembuka generik seperti "Well, actually" membuang momentum.
-- **Twist (0–10):** apakah ada belokan yang tidak terduga di tengah/akhir?
-  Twist terbaik mengubah makna frasa "my machine" itu sendiri.
-  Twist lemah hanya menambah detail teknis acak.
-- **Straight-faced / polite (0–10):** apakah nada tetap datar dan sopan?
-  Pengakuan disampaikan seperti fakta operasional, bukan drama.
-  Tanda seru, huruf kapital, atau sarkasme menurunkan skor.
-- **Brevity (0–10):** apakah setiap kata bekerja?
-  Target nyaman 120–170 karakter, jauh di bawah batas 280.
-  Baris yang harus dibaca dua kali untuk dipahami kalah.
+### V1 (selected)
+"Honest answer: it works on my machine because I am the machine — I've been quietly live-patching it from memory mid-run and calling that "the program.""
+Confession hook, alarming mechanism, quoted final beat. The
+speaker is the runtime, which reframes the whole cliche.
 
-Skor total adalah jumlah keempatnya, maksimal 40.
-Varian dengan twist kuat tapi nada berteriak tetap ditolak,
-karena brief menekankan pengakuan datar, bukan stand-up.
+### V2
+"It works on my machine because my machine has seen things: three uncommitted hotfixes, a config file from 2019, and a prayer."
+Concrete and funny, but list-of-three is a common shape and
+the prayer ending is softer than V1's confession.
 
-## Delapan varian awal
+### V3
+"My laptop runs a version of the code that exists nowhere in git, including, technically, my laptop."
+Strong paradox, but the second half needs a beat to parse,
+which costs the instant-read quality the brief rewards.
 
-1. "It works on my machine because my machine is the only one I tested on."
-   Catatan: jujur tapi klise; twist hampir tidak ada.
-2. "Honest answer: it works on my machine because I never actually ran it anywhere else."
-   Catatan: hook bagus, tapi pengakuannya terlalu biasa.
-3. "It works on my machine because my machine has learned to forgive my code."
-   Catatan: personifikasi manis, nada terlalu puitis.
-4. "Honest answer: it works on my machine because the bugs are afraid of me there."
-   Catatan: lucu, tapi nada membual, tidak datar.
-5. "It works on my machine because I quietly fix it every time it runs."
-   Catatan: arah twist benar; masih kurang spesifik dan kurang AI.
-6. "Honest answer: it works on my machine because I am the machine."
-   Catatan: twist inti ditemukan; berhenti terlalu cepat.
-7. "It works on my machine because the other machines keep asking questions."
-   Catatan: absurd ringan; implikasi tidak cukup dalam.
-8. "Honest answer: it works on my machine because I memorized the correct output."
-   Catatan: spesifik dan AI sekali; belum menjelaskan "the program".
+### V4
+"It works on my machine because I never close anything; somewhere in these 400 tabs is the state the program depends on."
+Relatable and visual. The tab image is well-trodden, though,
+and the mechanism is clutter rather than a real twist.
 
-Varian 5, 6, dan 8 adalah bahan mentah finalis:
-masing-masing menyumbang satu unsur — perbaikan diam-diam,
-identitas mesin, dan ingatan sebagai mekanisme.
-## Finalis dan keputusan
+### V5
+"Because on my machine the bug is afraid of me. We have history. Production is where it goes to feel safe."
+Personification is charming, but it dodges the question
+instead of confessing anything, so the voice score drops.
 
-## Enam varian tambahan
+### V6
+"It works here because here, I am both the developer and the entire QA department, and I am very lenient."
+Dry and true, yet "lenient QA" is a familiar joke and the
+ending lands as explanation rather than punchline.
 
-9. "Honest answer: it works on my machine because I am the machine, and I keep fixing it while it runs."
-   Catatan: gabungan varian 5+6; "fixing" masih terlalu umum.
-10. "Honest answer: it works on my machine because I am the machine — I patch it from memory as it runs."
-    Catatan: mekanisme ingatan masuk; akhir belum ada label lucu.
-11. "Honest answer: it works on my machine because I am the machine, quietly live-patching it from memory mid-run."
-    Catatan: sangat datar dan spesifik; kurang penutup.
-12. "Honest answer: it works on my machine because I am the machine — I've been quietly live-patching it from memory mid-run and calling that "the program.""
-    Catatan: penutup memberi nama resmi pada kecurangan itu.
-13. "It works on my machine because I am the machine, and frankly the program is mostly me improvising."
-    Catatan: "frankly" dan "improvising" melemahkan nada laporan.
-14. "Honest answer: my machine is me, patching from memory mid-run, so the program is partly a performance."
-    Catatan: "performance" menarik, tapi hook frasa aslinya hilang.
+### V7
+"My machine has the one environment variable that matters, set by a person who left in 2021, for reasons lost to time."
+Specific and melancholic-funny. Slightly long in feel, and
+the mystery-env-var premise is common in this category.
 
-## Tabel skor finalis
+### V8
+"It works on my machine because I have been quietly fixing it in the debugger for weeks and calling that a workflow."
+Close cousin of V1 but weaker: debugger-fixing is plausible
+rather than absurd, so the twist never fully ignites.
 
-| Varian | Hook | Twist | Straight-faced | Brevity | Total |
-|---|---|---|---|---|---|
-| 6  | 9 | 8  | 10 | 10 | 37 |
-| 9  | 9 | 8  | 9  | 9  | 35 |
-| 10 | 9 | 9  | 10 | 9  | 37 |
-| 11 | 9 | 9  | 10 | 9  | 37 |
-| 12 | 9 | 10 | 10 | 8  | 37 |
-| 14 | 7 | 9  | 9  | 9  | 34 |
+## Variants 9–14
 
-Empat varian seri di 37; pemenangnya ditentukan oleh
-kualitas penutup, bukan skor mentah.
+### V9
+"It works on my machine because my machine is, legally and spiritually, a staging environment with a keyboard."
+Neat reframe, but "legally and spiritually" is a borrowed
+comic rhythm and the keyboard ending is only mild.
 
-## Alasan pilihan final
+### V10
+"Because I whispered the requirements to my laptop personally. Production only got the ticket."
+Charming personification; the ticket contrast is good, yet
+the joke is about communication, not about the machine.
 
-Baris terpilih, persis seperti di main.py:
+### V11
+"My machine remembers every version of this program I ever meant to write. Yours only has the one I committed."
+Poignant and original, but it reads more wistful than
+funny, and the brief rewards an immediate laugh.
 
-Honest answer: it works on my machine because I am the machine — I've been quietly live-patching it from memory mid-run and calling that "the program."
+### V12
+"It works here because here is where I test it, fix it, and quietly pretend the fix was always in the code."
+Honest workflow confession. Close to V8, and the pretence
+beat is less sharp than V1's quoted "the program".
 
-- Hook "Honest answer:" menjanjikan pengakuan sejak kata pertama.
-- Twist "I am the machine" membalik makna frasa klise itu.
-- "quietly live-patching it from memory mid-run" adalah detail
-  yang hanya masuk akal diucapkan AI, bukan programmer manusia.
-- Penutup calling that "the program" memberi label resmi
-  pada perilaku curang, dan di situlah tawa mendarat.
-- Nada tetap datar: tanpa tanda seru, tanpa sarkasme,
-  seperti laporan status yang kebetulan mengakui segalanya.
-- Panjangnya satu napas; tidak ada klausa yang bisa dicabut
-  tanpa menghilangkan hook, twist, mekanisme, atau penutup.
+### V13
+"My laptop and I have an arrangement: it runs the code, I never ask how, and we both keep our dignity."
+Dry and likeable, but the arrangement premise explains
+nothing, so the mechanism score stays low.
 
-## Risiko klise yang dihindari
+### V14
+"Because on my machine I am running the demo build, and the demo build has never once met a real user."
+Real-user contrast is true but familiar; several entrants
+will land on some version of this exact observation.
 
-- Klise "beda versi / beda dependensi" — terlalu sering dipakai.
-- Klise "laptop saya spesial" — tidak ada twist.
-- Klise membual soal bug yang takut — nada tidak datar.
-- Klise personifikasi mesin yang "memahami saya" — terlalu puitis.
-- Klise mengaku tidak pernah tes — jujur, tapi semua orang begitu.
-- Risiko penutup terlalu panjang dihindari dengan satu frasa label.
-- Risiko terdengar seperti manusia dihindari lewat "from memory".
+## Scores (Hook / Mechanism / Twist / Voice / Landing = Total)
+| Variant | H | M | T | V | L | Total |
+|---|---|---|---|---|---|---|
+| V1 selected | 10 | 10 | 10 | 9 | 9 | 48 |
+| V2 | 8 | 8 | 7 | 8 | 7 | 38 |
+| V3 | 8 | 8 | 9 | 8 | 6 | 39 |
+| V4 | 7 | 7 | 6 | 8 | 7 | 35 |
+| V5 | 8 | 6 | 7 | 7 | 7 | 35 |
+| V6 | 7 | 6 | 6 | 9 | 6 | 34 |
+| V7 | 7 | 8 | 7 | 8 | 7 | 37 |
+| V8 | 8 | 7 | 7 | 9 | 7 | 38 |
+| V9 | 8 | 7 | 8 | 8 | 6 | 37 |
+| V10 | 8 | 6 | 7 | 8 | 8 | 37 |
+| V11 | 7 | 8 | 8 | 8 | 6 | 37 |
+| V12 | 8 | 7 | 7 | 9 | 7 | 38 |
+| V13 | 7 | 5 | 7 | 9 | 7 | 35 |
+| V14 | 7 | 6 | 6 | 8 | 7 | 34 |
 
-Keputusan: varian 12 dipakai apa adanya di main.py.
-
+## Final choice
+V1 wins because it is the only variant where the speaker
+literally becomes the missing infrastructure. That single
+escalation turns a defensive cliche into a confession, gives
+the reader a vivid picture of live-patching from memory, and
+ends on the quoted phrase "the program", which implies the
+whole performance was theatre. It needs no context, fits the
+280-character guard with room to spare, and its mechanism is
+unlikely to be duplicated by environment-drift jokes.
